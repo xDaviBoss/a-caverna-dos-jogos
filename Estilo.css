@@ -1,0 +1,426 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+
+    background-color: #0b1120;
+    color: #f8fafc;
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.5;    
+
+}
+   
+
+
+    /*Cabeçalho*/
+    
+    
+header {
+
+    background-color: #121929;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+
+}
+
+header h1 {
+
+    color: white; 
+}
+
+
+
+
+.logo {
+
+    font-size: 32px;
+    font-weight: bold;
+    color: #38bdf8;  
+    cursor: url(Crosshair\ Solid\ \(17\).png) 16 16, default; 
+
+}
+
+.logo::after {
+
+    content: " 👾";
+
+
+}
+
+.logo:hover {
+
+    animation: cores 4s infinite;
+    text-shadow: 0 0 10px #38bdf899;
+}
+
+
+
+
+
+nav {
+
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    flex-direction: column;
+    
+    
+}
+
+nav a {
+
+    transition: 0.3s;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: url(Crosshair\ Solid\ \(17\).png) 16 16, default;
+}
+
+  nav a:hover {
+
+    animation: cores 3s infinite;
+    text-shadow: 0 0 10px #38bdf899;
+}
+
+
+
+
+
+.banner {
+
+    margin-bottom: 20px;
+    color:#38bdf8;
+    text-align: center;
+    padding: 100px 15px;
+    cursor: url(Crosshair\ Transluscent\ \(93\).png) 16 16, default;
+}
+
+.banner p {
+
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.banner h2 {
+
+    text-shadow: 0 0 15px rgba(56, 189, 248, 0.5);
+    font-size: 35px;
+    margin-bottom: 20px;
+    color:#38bdf8;
+}
+/* irmão adjacente */
+.banner h2 + p {
+
+    color: #cbd5e1;
+
+}
+
+
+
+
+
+/* Comandos de Estilização do Botão */
+
+
+button {
+
+    box-shadow: 0 0 15px rgba(56, 189, 248 0.3);
+    background-color: #38bdf8;
+    color: white;
+    border: none;       
+    border-radius: 8px;
+    padding: 12px 25px;
+    cursor: url(Crosshair\ Transluscent\ \(93\).png) 16 16, default;
+    transition: 0.3s;
+
+}
+
+button:hover {
+
+    background-color: #38bdf8;
+    transform: scale(1.10);
+    animation: mudaCorBotao 2s infinite;
+}
+
+
+
+
+/* Estilização do Corpo do Site */
+
+
+.jogos {
+
+    padding: 60px 40px;
+}
+
+.jogos h2 {
+
+    text-align: center;
+    margin-bottom: 40px;
+    color: #385bf8;
+}
+
+/* descendente */
+.jogos p {
+
+    line-height: 1.5;
+
+}
+/* filho direto */
+.jogos h2::before {
+
+    content: "🎮 "
+}
+
+
+
+/* irmãos gerais */
+h3 ~ label {
+
+    color: #93c5fd;
+
+}
+
+.sobre p {
+
+    margin-top: 20px;
+    line-height: 1.6;
+
+} 
+
+
+
+
+
+
+.cards {
+    
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    cursor: url(Crosshair\ Transluscent\ \(93\).png) 16 16, pointer;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.cards > .card {
+
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
+
+}
+
+.card {
+
+    background-color: #1e293b;
+    width: 90%;
+    padding: 20px;
+    border-radius: 20px;
+    transition: 0.3s;
+    
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+}
+
+.card h3 {
+
+    margin-bottom: 15px;
+    color: #93c5fd;
+
+}
+
+.card p {
+
+    line-height: 1.6;
+
+}
+
+.card:hover {
+    
+    transform: translateY(-20px) scale(1.03);
+    animation: mudaCorCard 6s infinite;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+
+}
+
+
+.card:nth-child(odd) {
+
+    border: 2px solid #38bdf8;
+
+}
+
+
+.card:nth-child(even) {
+
+    border: 2px solid #4f46e5
+}
+
+
+
+
+/* Estilização do Rodapé do Site */
+
+
+
+.sobre {
+
+    padding: 60px 40px;
+    
+}
+
+.sobre p::first-letter {
+
+    font-size: 30px;
+    color: #2767ff;
+    font-weight: bold;
+
+}
+
+.sobre p::first-line {
+
+    color: #4f46e5;
+
+}
+
+
+
+
+.contato {
+
+    padding: 60px 40px;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+
+}
+
+.contato h2::before {
+
+    content: "📩 ";
+
+}
+
+
+
+
+input:focus,
+textarea:focus {
+
+    outline: 2px solid #38bdf8;
+    
+}
+
+input:required {
+
+    border-left: 4px solid #38bdf8;
+    
+}
+
+input:checked {
+
+    accent-color: #38bdf8;
+}
+
+footer {
+
+    text-align: center;
+    padding: 20px;
+    background-color: #111827;
+    margin-top: 40px;
+
+}
+
+
+
+
+/* Formulario */
+form {
+
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+}
+
+form h3 {
+
+    margin-top: 20px;
+    color: #93c5fd;
+
+}
+
+
+
+input[type="text"],
+input[type="email"],
+textarea {
+
+    background-color: #0f172a;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+
+}
+
+
+.jogos,
+.sobre,
+.contato {
+
+padding: 40px 20px;
+
+}
+
+
+
+
+
+
+/*Códigos que usei para deixar o hover rgb (Utilizei a internet)*/
+
+@keyframes cores {
+    0% { color: rgb(56, 189, 248); }
+    50% { color: rgb(139, 92, 246); }
+    100% { color: rgb(34, 197, 94); }
+
+}    
+
+@keyframes mudaCorBotao{
+       
+        0%, 100% {
+        background-color: #38bdf8;}
+        33% {
+        background-color: #2147a1;}
+        66% {
+        background-color: #385bf8;}
+
+}
+
+@keyframes mudaCorCard{
+       
+        0% {
+        background-color: #26398d;}
+        25% {
+        background-color:  #1e2f7c;}
+        50%{
+        background-color: #26398d;}
+        75%{
+        background-color: #24344e;}
+}

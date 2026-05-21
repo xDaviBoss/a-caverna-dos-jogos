@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">   
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    
+    <title>A Caverna dos Jogos</title> 
+    <link rel="stylesheet" href="Estilo.css">
+
+</head>
+
+<body>
+
+    <header>
+
+            <h1 class="logo">A Caverna dos Jogos</h1>
+
+    
+        <nav>
+
+            <a href="#inicio">Início</a>
+
+            <a href="#jogos">Jogos</a>
+
+            <a href="#sobre">Sobre</a>
+
+            <a href="#contato">Contato</a>
+
+        </nav>
+
+    </header>
+
+    <section class="banner" id="inicio">
+
+        <h2>Bem-vindo à Caverna dos Jogos</h2>
+
+        <p>
+            Reviva os clássicos que fizeram história e marcaram milhões de jogadores.
+        </p>
+
+        <button>Explorar Jogos</button>
+
+    
+    </section>
+
+ 
+    <section class="jogos" id="jogos">
+
+        <h2>Games Lendários</h2> 
+
+        <!-- Area dos jogos -->
+
+        <div class="cards">
+
+            
+            <div class="card">
+
+                <h3>Super Mario World</h3>
+
+                <p>
+                    Super Mario World é o principal jogo da série Super Mario no Super Nintendo, projetado por Shigeru Miyamoto e desenvolvido e publicado pela Nintendo. 
+                    Situado na Terra dos Dinossauros, a trama gira em torno do encanador chamado Mario, o personagem jogável, que visa resgatar a Princesa Peach das garras do antagonista, Bowser, contando com a ajuda de seu novo aliado Yoshi para derrotar os Koopas.
+                </p>
+
+            </div>
+
+            
+            <div class="card">
+
+                <h3>The Legend of Zelda</h3> 
+                    
+                <p>
+                   The Legend of Zelda é o primeiro jogo da série A Lenda de Zelda, projetado por Shigeru Miyamoto e desenvolvido e publicado pela Nintendo. 
+                   
+                   Situado na terra de Hyrule, a trama gira em torno de um garoto chamado Link, o personagem jogável, que visa resgatar a Princesa Zelda das garras do antagonista, Ganon, recolhendo os oito fragmentos da Triforça, um artefato poderoso.
+                </p>
+
+            </div>
+
+            
+            <div class="card">
+
+                <h3>Doom (1993)</h3> 
+
+                
+                <p> Doom é o pioneiro jogo da série de tiro em primeira pessoa Doom, projetado por John Romero e John Carmack e desenvolvido e publicado pela id Software. 
+                </p>
+
+                <p> Situado nas luas de Marte, a trama gira em torno de um fuzileiro espacial sem nome, o personagem jogável, que visa fechar os portais interdimensionais que ligam a base ao inferno após experimentos secretos darem errado, derrotando hordas de demônios para salvar a Terra da invasão. 
+                </p>
+
+            </div>
+
+           
+            <div class="card">
+
+                <h3>Sonic - The Hedgehog (1991)</h3> 
+
+                <p>
+                    Sonic the Hedgehog é um jogo de plataforma 2D publicado pela Sega para os consoles Genesis e Mega Drive.
+                    Os jogadores controlam Sonic, um ouriço, em sua jornada para derrotar o Dr. Eggman, que está em busca das poderosas Esmeraldas do Caos na Ilha Sul. A jogabilidade envolve usar o Ataque Giratório para derrotar inimigos e coletar anéis para recuperar energia.
+                </p>
+
+            </div>
+            
+            <div class="card">
+                <h3>CS 1.6</h3> 
+
+                <p>
+                    Counter-Strike (CS 1.6) é um jogo de tiro em primeira pessoa multijogador criado inicialmente por Minh Le e Jess Cliffe como um mod para Half-Life. 
+                    O jogo é baseado em rodadas nas quais equipes de contraterroristas e terroristas combatem-se até a eliminação completa de um dos times, e tem como objetivo principal plantar e desarmar bombas, ou sequestrar e salvar reféns.
+                </p>
+
+            </div>
+
+            <div class="card">
+                <h3>Need for Speed Underground</h3> 
+
+                <p>
+                    Need for Speed: Underground é o sétimo jogo da aclamada série de corrida Need for Speed, desenvolvido e publicado pela EA Games.                  
+                    A trama gira em torno de um piloto novato, que visa subir no ranking das corridas noturnas clandestinas para derrotar o antagonista, Eddie, e sua gangue, utilizando um sistema inédito de customização completa de carros de rua tunados.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="sobre" id="sobre">
+
+        <h2>Nossa História:</h2>
+        
+            <p>Como tudo começou? 
+            A verdade é que a gente não viveu a época em que esses jogos saíram no cinema ou em cartuchos físicos            
+            - nossa geração conheceu o mundo dos games já no 3D e no multiplayer online. Mas quem disse que você precisa ter quarenta anos para reconhecer um clássico?
+            </p>
+
+            <p> O site nasceu da nossa própria curiosidade ao descobrir relíquias como o Doom original, Super Mario, Sonic e tantos outros.
+            Percebemos que, mesmo com gráficos simples de trinta anos atrás, a diversão, a dificuldade e a trilha sonora desses jogos dão um banho em muito lançamento atual que custa caro e vem cheio de bugs.
+            </p>
+
+    </section>
+
+
+
+<!-- form -->
+
+
+    <section class="contato" id="contato">
+
+        <h2>Contato</h2>
+
+        <form>
+
+            <label for="nome_de_usuario">Nome</label>
+              
+            <input
+            
+                type="text"
+                id="nome_de_usuario"
+                placeholder="Digite seu nome"
+                required
+                minlength="3"
+            >
+                        
+            <label for="email_de_usuario">Email</label>
+            
+            <input
+                
+                type="email"
+                id="email_de_usuario"
+                placeholder="Digite seu email"
+                required
+                minlength="6"
+            >
+
+           
+            <label for="mensagem_user">Informe o motivo do contato</label>
+
+            <textarea
+                id="mensagem_user"
+                minlength="8"
+
+                placeholder="Digite sua mensagem"
+            ></textarea>
+
+           
+            
+            <h3>Qual gênero você prefere?</h3>
+
+            <label>
+
+                <input type="radio" name="genero" value="FPS">
+
+                FPS
+
+            </label>
+
+            <label>
+
+                <input type="radio" name="genero" value="plataforma">
+
+                Jogos de Plataforma
+
+            </label>
+
+            <label>
+
+                <input type="radio" name="genero" value="luta">
+
+                Luta
+
+            </label>
+
+            <label>
+
+                <input type="radio" name="genero" value="rpg">
+
+                RPG
+
+            </label>
+
+            <label>
+
+                <input type="radio" name="genero" value="arcade">
+
+                Arcade
+
+            </label>
+
+
+            <label>
+
+                <input type="radio" name="genero" value="acao_e_aventura">
+
+                Ação e Aventura
+
+            </label>
+
+            <label>
+
+                <input type="radio" name="genero" value="corrida">
+
+                Corrida
+
+            </label>
+
+
+            <label>
+
+                <input type="radio" name="genero" value="estrategia">
+
+                Estratégia
+
+            </label>
+
+            <h3>Plataformas favoritas</h3>
+
+            <label>
+
+                <input type="checkbox">
+
+                PC
+
+            </label>
+
+            <label>
+
+                <input type="checkbox">
+
+                Playstation
+
+            </label>
+
+            <label>
+
+                <input type="checkbox">
+
+                Xbox
+
+            </label>
+
+            
+    
+            
+            <button type="submit">
+
+                Enviar
+
+            </button>
+
+        </form>
+
+    </section>
+
+   
+    <footer>
+
+        <p>
+             2026 A Caverna dos Jogos - Website created by Davi Moretti ©
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
